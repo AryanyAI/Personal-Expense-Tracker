@@ -1,0 +1,60 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+.cache/
+.tmp/
+temp/
+
+# Tooling caches
+.vite/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.storybook-out/
+coverage/
+
+# Env and secrets (keep out of repo)
+.env
+.env.*
+*.local
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Tests/artifacts
+jest-html-reporters-*.html
+*.snap
+
+# Misc
+.eslintcache
+.stylelintcache
+*.swp
+*.swo
+
+./CSV_IMPORT_GUIDE.md
+
+# GitHub pages/workflows 
+# .github/

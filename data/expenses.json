@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mgfg7pe0_6b0mav",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-06",
+    "description": "Lunch",
+    "createdAt": "2025-10-06T18:12:33.480Z"
+  },
+  {
+    "id": "mgfg89o7_n3242n",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-06",
+    "description": "Food",
+    "createdAt": "2025-10-06T18:12:59.768Z"
+  },
+  {
+    "id": "mgfg8rmu_5reui7",
+    "amount": 299,
+    "category": "Transport",
+    "date": "2025-10-06",
+    "description": "Travel",
+    "createdAt": "2025-10-06T18:13:23.046Z"
+  },
+  {
+    "id": "mgfgkt98_cbtazc",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-06",
+    "description": "Lunch",
+    "createdAt": "2025-10-06T18:22:45.020Z"
+  },
+  {
+    "id": "mgfglo3i_y8112b",
+    "amount": 21,
+    "category": "Transport",
+    "date": "2025-10-06",
+    "description": "Travel",
+    "createdAt": "2025-10-06T18:23:24.990Z"
+  },
+  {
+    "id": "mgfgmnc6_rbl980",
+    "amount": 240,
+    "category": "Entertainment",
+    "date": "2025-10-06",
+    "description": "Movie",
+    "createdAt": "2025-10-06T18:24:10.662Z"
+  },
+  {
+    "id": "mgfgnjr5_xg82md",
+    "amount": 950,
+    "category": "Bills",
+    "date": "2025-10-06",
+    "description": "Mobile",
+    "createdAt": "2025-10-06T18:24:52.673Z"
+  },
+  {
+    "id": "mgfgoj17_6ded4d",
+    "amount": 900,
+    "category": "Bills",
+    "date": "2025-10-06",
+    "description": "Mobile recharge",
+    "createdAt": "2025-10-06T18:25:38.395Z"
+  },
+  {
+    "id": "mgfgr5d9_zfugdy",
+    "amount": 20,
+    "category": "Food",
+    "date": "2025-10-06",
+    "description": "food",
+    "createdAt": "2025-10-06T18:27:40.653Z"
+  },
+  {
+    "id": "mgfhsmpd_2vh4hc",
+    "amount": 20,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "food",
+    "createdAt": "2025-10-06T18:56:49.393Z"
+  },
+  {
+    "id": "mgg30hxx_ar6rhi",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "Lunch",
+    "createdAt": "2025-10-07T04:50:48.405Z"
+  },
+  {
+    "id": "mgg3lqlb_i8gfot",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "Lunch",
+    "createdAt": "2025-10-07T05:07:19.391Z"
+  },
+  {
+    "id": "mgg5tcul_x03dat",
+    "amount": 100,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "Lunch",
+    "createdAt": "2025-10-07T06:09:14.061Z"
+  },
+  {
+    "id": "mgg60p41_ewbk27",
+    "amount": 20,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "Chocolate",
+    "createdAt": "2025-10-07T06:14:56.545Z"
+  },
+  {
+    "id": "mgg6vmue_dg2qnm",
+    "amount": 20,
+    "category": "Food",
+    "date": "2025-10-07",
+    "description": "food",
+    "createdAt": "2025-10-07T06:38:59.942Z"
+  }
+]
